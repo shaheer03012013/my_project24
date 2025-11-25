@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Changing text color</title>
+        <style>
+            #myElement {
+                border: 1px solid#CCC;
+                width: 100px;
+                height: 100px;
+            }
+                .buttons {
+                    padding: 20px;
+                    width: 200px;
+                    margin: auto;
+                    align-self: center;
+                }
+        </style>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <h2>Changing font color of HTML Elements in Javascript</h2>
+        <div id="myElement">Chsnge my color</div>
+        <br>
+        <button type="button" onclick="changeStyle()">Click me</button>
+        <script>
+            function changeStyle() {
+                var element = document.getElementById("myElement");
+                element.style.color = #FF0000;
+            }
+        </script> 
+
+
+    </body>
+</html>
